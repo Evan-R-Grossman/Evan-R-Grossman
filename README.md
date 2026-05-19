@@ -1,5 +1,9 @@
 ## Hi there 👋
-
+Hi, I'm Evan! I'm a data analyst building toward a full-time role, 
+currently focused on Excel, SQL, and Tableau. 
+My portfolio below covers projects across sports analytics, 
+public-sector data, and e-commerce.  
+FROM: Chicagoland area  •  EMAIL: evan.grossman@icloud.com
 <!--
 **Evan-R-Grossman/Evan-R-Grossman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
